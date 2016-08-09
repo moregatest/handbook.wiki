@@ -16,7 +16,7 @@ npm install proxy-lists --save
 
 overnesting 解釋
 ```
-當太多的callback callback 你的程式碼會變成一顆很難閱讀的大洋蔥
+nodejs很常用callback 當太多的callback callback 你的程式碼會變成一顆很難閱讀的大洋蔥 難以閱讀
 
 可參考
 http://ball.logdown.com/posts/199525-super-annoying-nodejs-study-notes-async
