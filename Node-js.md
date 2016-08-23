@@ -21,3 +21,7 @@ nodejs很常用callback 當太多的callback callback 你的程式碼會變成�
 可參考
 http://ball.logdown.com/posts/199525-super-annoying-nodejs-study-notes-async
 ```
+Command Line開發相關
+```
+https://developer.atlassian.com/blog/2015/11/scripting-with-node/
+```
