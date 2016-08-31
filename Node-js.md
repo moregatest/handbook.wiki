@@ -25,3 +25,13 @@ Command Line開發相關
 ```
 https://developer.atlassian.com/blog/2015/11/scripting-with-node/
 ```
+
+如果node無異常訊息反餽即跳出
+```
+http://stackoverflow.com/questions/19882344/node-js-server-crashing-without-error-message
+process.on('uncaughtException', function (exception) {
+  console.log(exception); // to see your exception details in the console
+  // if you are on production, maybe you can send the exception details to your
+  // email as well ?
+});
+```
