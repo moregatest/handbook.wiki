@@ -61,5 +61,9 @@ sudo ln -sf /usr/local/n/versions/node/<VERSION>/bin/node /usr/bin/node
 sudo n latest
 ```
 
+指定route到pppoe並指定gateway
+```
+http://www.cyberciti.biz/faq/linux-setup-default-gateway-with-route-command/
+```
 
 
