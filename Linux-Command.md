@@ -70,4 +70,7 @@ http://www.cyberciti.biz/faq/linux-setup-default-gateway-with-route-command/
 ```
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
-
+取得 mac Address
+```
+ifconfig eth0 | grep -o -E '([[:xdigit:]]{1,2}:){5}[[:xdigit:]]{1,2}'
+```
