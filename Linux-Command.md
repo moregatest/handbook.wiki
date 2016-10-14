@@ -66,4 +66,8 @@ sudo n latest
 http://www.cyberciti.biz/faq/linux-setup-default-gateway-with-route-command/
 ```
 
+取得IP
+```
+ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
+```
 
