@@ -9,4 +9,5 @@ webdriver是一個跨瀏覽器的瀏覽器控制API 他又具備跨語言的特�
 3.安裝 webdriver.io
 http://webdriver.io/guide.html
 
-
+4.參考資料
+http://tedshd.logdown.com/posts/774036-webdriverio-introduction-to-front-end-test-notes
