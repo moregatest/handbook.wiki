@@ -23,3 +23,14 @@ https://github.com/imgo/imgo/blob/master/imgo
 
 可能使用SQS & S3 方案參考
 https://github.com/pxg/S3-image-compression
+
+###安裝 mozjpeg
+http://www.dakulov.com/compile-and-use-mozjpeg-under-centos-6-5/
+
+`yum install wget autoconf automake gcc nasm  `
+`wget https://github.com/mozilla/mozjpeg/releases/download/v3.1/mozjpeg-3.1-release-source.tar.gz  `
+`tar xvfz mozjpeg-3.1-release-source.tar.gz  `
+`cd mozjpeg  `
+`./configure`
+`make  `
+`make install  `
