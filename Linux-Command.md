@@ -74,3 +74,8 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
 ifconfig eth0 | grep -o -E '([[:xdigit:]]{1,2}:){5}[[:xdigit:]]{1,2}'
 ```
+
+備份修改過的檔案成update.tgz
+```
+tar -czvf update.tgz --newer-mtime="3 weeks ago" ./
+```
