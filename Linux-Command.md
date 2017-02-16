@@ -79,3 +79,8 @@ ifconfig eth0 | grep -o -E '([[:xdigit:]]{1,2}:){5}[[:xdigit:]]{1,2}'
 ```
 tar -czvf update.tgz --newer-mtime="3 weeks ago" ./
 ```
+TOP實用集錦
+```
+c - display absolute path of running process.
+
+```
