@@ -14,6 +14,8 @@ find /APP/readyscript/pc2-template/ -name "*.php" -exec grep -nH "selfurl" {} \;
 ```shell
 find /APP/readyscript/pc2-template/ -name "*.php" | xargs sed -i 's/,selfDomainURL()/,pc::selfDomainURL()/g'
 find /APP/readyscript/pc2-template/customized-anko -name "*.php" | xargs sed -i 's/,selfurl()/,pc::selfURL()/g'
+find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/js files/src\/js/g'
+find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/ilightbox.packed.js/ilightbox.js/g'
 ```
 正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
 ```shell
