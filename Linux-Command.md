@@ -86,3 +86,16 @@ TOP實用集錦
 c - display absolute path of running process.
 
 ```
+CURL檢查網站響應時間
+```
+curl -i -s -w '\nLookup time:\t%{time_namelookup}\nConnect time:\t%{time_connect}\nAppCon time:\t%{time_appconnect}\nRedirect time:\t%{time_redirect}\nPreXfer time:\t%{time_pretransfer}\nStartXfer time:\t%{time_starttransfer}\n\nTotal time:\t%{time_total}\n' -o /dev/null http://www.google.com
+```
+回應如下
+```
+Lookup time:    12.528274
+Connect time:   12.633878
+AppCon time:    0.000000
+Redirect time:  0.000000
+PreXfer time:   12.633920
+StartXfer time: 12.742983
+```
