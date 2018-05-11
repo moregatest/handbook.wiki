@@ -99,3 +99,7 @@ Redirect time:  0.000000
 PreXfer time:   12.633920
 StartXfer time: 12.742983
 ```
+netstat查詢proccess與連入ip
+```
+netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
+```
