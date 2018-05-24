@@ -99,6 +99,16 @@ Redirect time:  0.000000
 PreXfer time:   12.633920
 StartXfer time: 12.742983
 ```
+curl 檢查反饋碼
+```
+curl -Is https://www.hopak.com | grep -Fi HTTP/1.1 
+```
+
+rsync 範例
+```
+rsync -avhr --include '*.php' --exclude 'pc2-template' -e "ssh -i /home/user/.ssh/user.pem" /APP/readyscript/ xxx@xxx.ec2.xxx.com:/APP/readyscript/
+```
+
 netstat查詢proccess與連入ip
 ```
 netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
