@@ -39,7 +39,7 @@ awk '$9 ~ /500/ && $4 ~ /24\/Oct/ {print $0}' /var/log/httpd/www.xxx.com.tw-acce
 ```
 找出10/24日 500的紀錄
 ```shell
-awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.anxxxko.com.tw-access_log | sort | uniq -c | sort -n
+awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.xxx.com.tw-access_log | sort | uniq -c | sort -n
 ```
 統計500的紀錄 分別已網址 日期作區個
 ```shell
