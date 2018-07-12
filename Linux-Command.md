@@ -31,15 +31,15 @@ awk '$6 ~ /POST/ && $9 ~ /500/ {print $1 " " $7}' /var/log/httpd/access_log | so
 ```
 顯示有POST並且return 500的IP統計
 ```shell
-awk '($14 ~ /Google/ && $9 ~ /500/) {print $7}' /etc/httpd/logs/www.anko.com.tw-access_log | sort | uniq -c | sort -n
+awk '($14 ~ /Google/ && $9 ~ /500/) {print $7}' /etc/httpd/logs/www.xxx.com.tw-access_log | sort | uniq -c | sort -n
 ```
 找出被googleBot訪問並且return 500的網頁
 ```shell
-awk '$9 ~ /500/ && $4 ~ /24\/Oct/ {print $0}' /var/log/httpd/www.anko.com.tw-access_log | sort | uniq -c | sort -n 
+awk '$9 ~ /500/ && $4 ~ /24\/Oct/ {print $0}' /var/log/httpd/www.xxx.com.tw-access_log | sort | uniq -c | sort -n 
 ```
 找出10/24日 500的紀錄
 ```shell
-awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.anko.com.tw-access_log | sort | uniq -c | sort -n
+awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.anxxxko.com.tw-access_log | sort | uniq -c | sort -n
 ```
 統計500的紀錄 分別已網址 日期作區個
 ```shell
