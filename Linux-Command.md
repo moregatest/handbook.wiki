@@ -113,3 +113,8 @@ netstat查詢proccess與連入ip
 ```
 netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
 ```
+
+sqlite cli 匯出 csv
+```
+sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Content\"" > out.csv
+```
