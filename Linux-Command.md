@@ -43,6 +43,13 @@ awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.xxx.com.tw-access_log
 ```
 統計500的紀錄 分別已網址 日期作區個
 ```shell
+
+找出特定區域 符合數個特徵
+
+```shell
+cat access-06.log |grep "test.dev.com" |grep "GET / " | grep "rps01"
+```
+
 grep CRON /var/log/syslog
 ```
 顯示crontab紀錄
