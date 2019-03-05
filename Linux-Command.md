@@ -130,3 +130,8 @@ sqlite cli 匯出 csv
 ```
 sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Content\"" > out.csv
 ```
+
+清空 fastcgi 快取
+```
+systemctl reload rh-php71-php-fpm
+```
