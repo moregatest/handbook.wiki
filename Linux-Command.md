@@ -135,3 +135,8 @@ sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Cont
 ```
 systemctl reload rh-php71-php-fpm
 ```
+
+laravel專案檔案目錄權限一鍵安裝
+```
+https://github.com/arieltoledo/larafolder
+```
