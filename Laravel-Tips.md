@@ -18,3 +18,15 @@ npm run production
 資料參考:
 https://laravel.com/docs/5.8/mix
 https://docs.laravel-dojo.com/laravel/5.5/mix
+
+# Clouldflare
+.env 的部分需改成https
+```
+APP_URL=https:\\xxx.com.tw
+```
+因為用Flexble的方式 大後方仍適用普通http接clouldflare的訪問
+所以得用伺服器設定的方式強迫php覺得request的協定是https
+需要.htaccess添加
+```
+SetEnvIf x-forwarded-proto https HTTPS=on
+```
