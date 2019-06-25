@@ -30,3 +30,17 @@ APP_URL=https:\\xxx.com.tw
 ```
 SetEnvIf x-forwarded-proto https HTTPS=on
 ```
+
+#DebugBar的用法
+##blade模板也好用
+https://github.com/barryvdh/laravel-debugbar
+```
+Debugbar::info($object);
+Debugbar::error('Error!');
+Debugbar::warning('Watch out…');
+Debugbar::addMessage('Another message', 'mylabel');
+```
+
+#Voyager多語系應用
+https://docs.laravelvoyager.com/core-concepts/multilanguage
+
