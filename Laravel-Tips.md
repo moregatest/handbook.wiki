@@ -31,14 +31,35 @@ APP_URL=https:\\xxx.com.tw
 SetEnvIf x-forwarded-proto https HTTPS=on
 ```
 
-#DebugBar的用法
-##blade模板也好用
+# DebugBar的用法
+## blade模板也好用
 https://github.com/barryvdh/laravel-debugbar
 ```
 Debugbar::info($object);
 Debugbar::error('Error!');
 Debugbar::warning('Watch out…');
 Debugbar::addMessage('Another message', 'mylabel');
+```
+
+但有時候 Debuger出不來 那可用 dd($arg1,$arg2,....) 這個函數 千萬別用 var_dump
+```
+可參考 https://codebriefly.com/laravel-5-6-debugging-dump-dd-functions/
+```
+或有時候真的都走不通 只能寫log 那
+```
+//首先確定有沒有引用到log的Favades
+use Illuminate\Support\Facades\Log;
+
+//然後在任何你想知道的地方使用 大約如下語法
+Log::emergency($message);
+Log::alert($message);
+Log::critical($message);
+Log::error($message);
+Log::warning($message);
+Log::notice($message);
+Log::info($message);
+Log::debug($message);
+
 ```
 
 #Voyager多語系應用
