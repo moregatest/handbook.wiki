@@ -63,5 +63,68 @@ Log::debug($message);
 ```
 
 #Voyager多語系應用
+```
 https://docs.laravelvoyager.com/core-concepts/multilanguage
+```
 
+# Pluck
+Arr::pluck 可以解析出hash構造的陣列的特定值 以陣列回傳
+```
+$parents = [
+    ['parent' => ['id' => 1, 'name' => 'James']],
+    ['parent' => ['id' => 8, 'name' => 'Lisa']],
+];
+Arr::pluck($parents, 'parent.name'); // ['James', 'Lisa']
+```
+
+# Optional
+## 在調用物件屬性的時候 如果該物件不具備該屬性 不會跳出錯誤
+```
+print optional($blog->author)->full_name;
+```
+
+# UUID
+## Str::uuid 可以調用隨機字串 
+```
+use Illuminate\Support\Str;
+echo(string) Str::uuid(); // "2ad4abcc-8adc-47b6-b21e-9e5497a8af1b"
+```
+
+# 陣列是否有值
+## 用逗號的方式 來做多維陣列是否有值的檢查
+```
+use Illuminate\Support\Arr;
+$blogs = ['blog' => ['title' => 'My blog', 'published' => true]];
+$contains = Arr::has($blogs, 'blog.title'); 
+// true
+$contains = Arr::has($blogs, ['blog.title', 'blog.published']); 
+// true
+$contains = Arr::has($blogs, ['blog.title', 'blog.author']); 
+// false
+```
+
+# Slug
+## 產生url friendly的字串
+```
+$slug = Str::slug('Laravel Is Awesome');
+$slug: "laravel-is-awesome"
+```
+
+# Paths 各種path函數
+```
+app_path
+base_path
+config_path
+database_path
+public_path
+resource_path
+storage_path
+
+echo storage_path();
+// Output:
+"C:\Path\To\My\Project\storage"
+
+echo storage_path('attachment.pdf');
+// Output:
+"C:\Path\To\My\Project\storage\attachment.pdf"
+```
