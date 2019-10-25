@@ -140,3 +140,9 @@ laravel專案檔案目錄權限一鍵安裝
 ```
 https://github.com/arieltoledo/larafolder
 ```
+
+Wget
+```
+wget -r -l4 –spider –delete-after –user-agent=”iOS 4_3 – iPhone – Safari 533.17.9″ –timeout=20 --follow-tags=a -D xxx.com.tw https://www.xxx.com.tw
+
+```
