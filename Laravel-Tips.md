@@ -128,3 +128,6 @@ echo storage_path('attachment.pdf');
 // Output:
 "C:\Path\To\My\Project\storage\attachment.pdf"
 ```
+
+#laravel Model 密技
+https://medium.com/@JinoAntony/10-hidden-laravel-eloquent-features-you-may-not-know-efc8ccc58d9e
