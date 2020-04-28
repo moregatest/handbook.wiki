@@ -25,6 +25,13 @@ find /APP/readyscript/pc2-template -name "*.po" -exec grep -E -o 'msgid "[^"]+"'
 ```shell
 awk '{ print length(), $0 | "sort -nr" }' po.log|uniq  > po-all.log
 ```
+huge file 參考
+https://stackoverflow.com/questions/11173868/efficient-sort-uniq-for-the-case-of-a-large-number-of-duplicates
+```shell
+awk '{c[$0]++}END{for(l in c){print c[l], l}}' <(find . -type f | xargs cat) | sort -n
+//或者
+awk '{c[$0]++}END{for(l in c){print c[l], l}}' input.txt | sort -n
+```
 Check bots success POSTs in apache access log
 ```shell
 awk '$6 ~ /POST/ && $9 ~ /500/ {print $1 " " $7}' /var/log/httpd/access_log | sort | uniq -c | sort -n | tail
