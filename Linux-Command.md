@@ -25,6 +25,10 @@ find /APP/readyscript/pc2-template -name "*.po" -exec grep -E -o 'msgid "[^"]+"'
 ```shell
 awk '{ print length(), $0 | "sort -nr" }' po.log|uniq  > po-all.log
 ```
+統計單文件重複行的次數 依次數多寡排序(降冪)
+```
+sort ips.txt | uniq -c | sort -bgr 
+```
 huge file 參考
 https://stackoverflow.com/questions/11173868/efficient-sort-uniq-for-the-case-of-a-large-number-of-duplicates
 ```shell
