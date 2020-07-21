@@ -30,7 +30,10 @@ for ( var i = 0; i < links.length; i++ ) {
 
 # Image
 
-### Lazy size 讓圖片在不可視區 延遲載入 這樣html內容較長 圖片載入較多的時候 google會覺得你好棒棒
+### Lazy size 
+
+讓圖片在不可視區 延遲載入 這樣html內容較長 圖片載入較多的時候 google會覺得你好棒棒
+
 ```
 lazysizes is a fast (jank-free), SEO-friendly and self-initializing lazyloader
  for images (including responsive images picture/srcset), iframes, scripts/widgets and much more. 
