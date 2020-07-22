@@ -40,5 +40,6 @@ lazysizes is a fast (jank-free), SEO-friendly and self-initializing lazyloader
 It also prioritizes resources by differentiating between crucial in view and near view elements to make perceived performance even faster.
 
 https://github.com/aFarkas/lazysizes
+https://web.dev/native-lazy-loading/
 
 ```
