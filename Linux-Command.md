@@ -29,10 +29,15 @@ awk '{ print length(), $0 | "sort -nr" }' po.log|uniq  > po-all.log
 ```
 sort ips.txt | uniq -c | sort -bgr 
 ```
-統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
+統計0access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
 ```
 awk '{print $4}' /cache/hcpu-2020-12-22.log  | sort | uniq -c | sort -n |awk '($1 > 10) {print  $2}' > /cache/block-ip.log
 ```
+統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過1次的IP 並查出國籍
+```
+awk '{print $4}' /cache/hcpu-2020-12-23.log  | sort | uniq -c | sort -n |awk '($1 > 0) {print  $2}'| awk '{printf("%s - ", $1) ; system("geoiplookup \"" $1 "\"")}' > allip.log
+```
+
 huge file 參考
 https://stackoverflow.com/questions/11173868/efficient-sort-uniq-for-the-case-of-a-large-number-of-duplicates
 ```shell
