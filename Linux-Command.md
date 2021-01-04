@@ -17,6 +17,13 @@ find /APP/readyscript/pc2-template/customized-anko -name "*.php" | xargs sed -i 
 find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/js files/src\/js/g'
 find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/ilightbox.packed.js/ilightbox.js/g'
 ```
+搜尋某日之後的更新檔案 
+```shell
+#濾掉有/storage 的檔案
+find /var/www/html/tung/globalize-front-laravel7/ -type f -newermt '2020-12-30' |grep -v /storage
+```
+
+
 正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
 ```shell
 find /APP/readyscript/pc2-template -name "*.po" -exec grep -E -o 'msgid "[^"]+"' {} \;|grep -E -o '"[^"]+"' | sort |uniq > po.log
