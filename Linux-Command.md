@@ -21,6 +21,10 @@ find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/ilightbox.
 ```shell
 #濾掉有/storage 的檔案
 find /var/www/html/tung/globalize-front-laravel7/ -type f -newermt '2020-12-30' |grep -v /storage
+#加上時間判斷
+find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" |grep -v /storage
+#有時候系統時間跟winscp的時間並不會一致 所以要看正確時間 要加上 -ls
+find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" -ls |grep -v /storage
 ```
 
 
@@ -36,7 +40,7 @@ awk '{ print length(), $0 | "sort -nr" }' po.log|uniq  > po-all.log
 ```
 sort ips.txt | uniq -c | sort -bgr 
 ```
-統計0access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
+統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
 ```
 awk '{print $4}' /cache/hcpu-2020-12-22.log  | sort | uniq -c | sort -n |awk '($1 > 10) {print  $2}' > /cache/block-ip.log
 ```
