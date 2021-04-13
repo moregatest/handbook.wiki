@@ -149,7 +149,9 @@ curl 檢查反饋碼
 ```
 curl -Is https://www.hopak.com | grep -Fi HTTP/1.1 
 ```
-
+```
+curl 'https://www.tianyancha.com/company/2338476316' -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:87.0) Gecko/20100101 Firefox/87.0' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8' -H 'Accept-Language: en-US,en;q=0.5' --compressed -H 'Referer: https://www.tianyancha.com/search?key=%E5%B9%BF%E5%B7%9E%E5%B7%B4%E8%BE%BE%E7%B2%BE%E5%AF%86%E5%88%80%E5%85%B7%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8' -H 'Connection: keep-alive' -H 'Upgrade-Insecure-Requests: 1' -H 'Pragma: no-cache' -H 'Cache-Control: no-cache'  -x "http://203.91.121.212:3128"
+```
 rsync 範例
 ```
 rsync -avhr --include '*.php' --exclude 'pc2-template' -e "ssh -i /home/user/.ssh/user.pem" /APP/readyscript/ xxx@xxx.ec2.xxx.com:/APP/readyscript/
