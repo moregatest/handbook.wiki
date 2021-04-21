@@ -35,3 +35,18 @@ process.on('uncaughtException', function (exception) {
   // email as well ?
 });
 ```
+程序管理 pm2 
+```
+pm2 可以讓 node 服務 crash 掉之後，自動幫我們重啟
+pm2 可以在 server 重啟之後，自動幫我們重啟
+pm2 可利用 CPU 多核，開啟多程序，已達到類似負載平衡的效果
+Graceful reload 可達成類似 rolling upgrade 的效果，0 downtime 升級
+多程序多服務，可提升處理 request 的速度
+可設定 cron 排程自動重啟時間
+pm2 提供多項資訊，包含已重啟次數、 CPU 用量、 memory 用量, process id, 等等…
+pm2 可以在指定的條件下，自動幫我們重啟，條件可以是’up time’, ‘已使用多少 memory’, 等等…,
+pm2 可以幫我們整理 log, 讓 log 以我們想要的週期分割檔案，並保存我們想要的數量，若有超過，自動刪除。
+pm2 提供簡單的部署方式，可一次性部署到多台 server
+pm2 可與 CD / CD 工具做結合， CI / CD 部署也沒有問題
+```
+[說明](https://medium.com/learn-or-die/%E5%A5%BD-pm2-%E4%B8%8D%E7%94%A8%E5%97%8E-fc7434cc8821)
