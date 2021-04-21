@@ -48,5 +48,18 @@ pm2 可以在指定的條件下，自動幫我們重啟，條件可以是’up t
 pm2 可以幫我們整理 log, 讓 log 以我們想要的週期分割檔案，並保存我們想要的數量，若有超過，自動刪除。
 pm2 提供簡單的部署方式，可一次性部署到多台 server
 pm2 可與 CD / CD 工具做結合， CI / CD 部署也沒有問題
+
+# 启动并把程序加入list中
+pm2 start [xxx.js]
+# 查看程序列表
+pm2 list
+# 查看单个程序详细信息
+pm2 show [name]
+# 停止程序
+pm2 stop www
+# pm2 restart [xxx]
+再次运行list中的程序
+# 删除列表中的程序
+pm2 delete [xxx]
 ```
 [說明](https://medium.com/learn-or-die/%E5%A5%BD-pm2-%E4%B8%8D%E7%94%A8%E5%97%8E-fc7434cc8821)
