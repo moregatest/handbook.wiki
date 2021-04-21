@@ -182,3 +182,7 @@ Wget
 wget -r -l4 –spider –delete-after –user-agent=”iOS 4_3 – iPhone – Safari 533.17.9″ –timeout=20 --follow-tags=a -D xxx.com.tw https://www.xxx.com.tw
 
 ```
+Chromium Command Line Switches
+```
+https://peter.sh/experiments/chromium-command-line-switches/
+```
