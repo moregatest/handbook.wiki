@@ -186,3 +186,8 @@ Chromium Command Line Switches
 ```
 https://peter.sh/experiments/chromium-command-line-switches/
 ```
+
+多SSH並行
+```
+parallel-ssh -p 3 -P --hosts "./sshHosts.txt" --user xxx -x "-i .ssh/xxx.pem" "echo 'https://www.tianyancha.com/company/2338476316' | httpx  -silent -title -random-agent -ip -content-length -status-code -web-server -verbose -cdn -json -no-color -tech-detect -follow-redirects -no-fallback"
+```
