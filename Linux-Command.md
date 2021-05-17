@@ -194,6 +194,7 @@ parallel-ssh -p 3 -P --hosts "./sshHosts.txt" --user xxx -x "-i .ssh/xxx.pem" "e
 
 多SSH並行 orgalorg
 ```
+#TODO sudo 待解決
 #execute cmd
 orgalorg -o ./readyscriptHost.lst -u yourAccount -C "ls /your_path -la |grep GeoIP2-City"
 #upload
