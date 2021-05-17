@@ -198,5 +198,5 @@ parallel-ssh -p 3 -P --hosts "./sshHosts.txt" --user xxx -x "-i .ssh/xxx.pem" "e
 #execute cmd
 orgalorg -o ./readyscriptHost.lst -u yourAccount -C "ls /your_path -la |grep GeoIP2-City"
 #upload
-orgalorg -o ./readyscriptHost.lst -u yourAccount -r / -U /APP/readyscript/def/GeoIP2-City.mmdb
+orgalorg -o ./readyscriptHost.lst -u yourAccount -r / -U /some_path/def/GeoIP2-City.mmdb
 ```
