@@ -204,7 +204,7 @@ orgalorg -o ./readyscriptHost.lst -u yourAccount -r / -U /some_path/def/GeoIP2-C
 gospider or httpx用法
 ```shell
 #httpx 分析是否有多語系宣告
-echo www.example.com | httpx -silent -title -random-agent -ip -content-length -status-code -web-server -verbose -cdn -json -no-color -tech-detect -follow-redirects -no-fallback -max-response-body-size=500 -include-response -filter-string=hreflang
+echo www.example.com | httpx -silent -match-string hreflang
 #gospider往下爬的用法 加上 --other-source 
 gospider -s https://www.example.com --js --other-source
 ```
