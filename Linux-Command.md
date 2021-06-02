@@ -208,3 +208,11 @@ echo www.example.com | httpx -silent -match-string hreflang
 #gospider往下爬的用法 加上 --other-source 
 gospider -s https://www.example.com --js --other-source
 ```
+
+RDS Kill mysql process
+```sql
+#https://www.pixelite.co.nz/article/finding-and-killing-long-running-mysql-queries/
+SELECT CONCAT('CALL mysql.rds_kill(',id,');')
+FROM information_schema.processlist
+WHERE user='drupal'
+```
