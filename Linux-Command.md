@@ -216,3 +216,18 @@ SELECT CONCAT('CALL mysql.rds_kill(',id,');')
 FROM information_schema.processlist
 WHERE user='drupal'
 ```
+
+pm2 與 laravel 的順暢工作 用listen ex:
+```
+apps:
+  - name: pm2-proxy-worker
+    script: artisan
+    watch: false
+    interpreter: php
+    args: "queue:listen --tries=1 --timeout=0 --delay=3  --memory=256"
+    restart_delay: 3000
+    error_file: ./storage/logs/queue.error.log
+    out_file: ./storage/logs/queue.out.log
+    pid_file: ./storage/app/queue.pid      
+
+```
