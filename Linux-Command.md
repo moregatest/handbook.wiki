@@ -162,6 +162,12 @@ netstat查詢proccess與連入ip
 netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
 ```
 
+計算網站服務的連線數(apache | nginx)
+```
+netstat -ant | grep -E ':80|:443' | wc -l
+ss -ant | grep -E ':80|:443' | wc -l
+```
+
 sqlite cli 匯出 csv
 ```shell
 sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Content\"" > out.csv
