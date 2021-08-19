@@ -176,6 +176,7 @@ sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Cont
 清空 fastcgi 快取
 ```shell
 systemctl reload rh-php71-php-fpm
+systemctl restart php7.4-fpm.service
 ```
 
 laravel專案檔案目錄權限一鍵安裝
