@@ -160,6 +160,18 @@ rsync -avhr --include '*.php' --exclude 'pc2-template' -e "ssh -i /home/user/.ss
 netstat查詢proccess與連入ip
 ```shell
 netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
+#Listing Apache processes with ps
+ps auxw | grep httpd | grep -v grep
+
+#Counting running Apache processes in Linux
+ps -auxw | grep httpd | grep -v grep | wc -l
+
+#Listing Apache connections sort by IP
+ss -ant |grep -E ':80|:443'|grep ESTAB| awk '{print $5}' | cut -d":" -f1 | sort | uniq -c | sort -nr
+
+#active internet connections on the server on port 80 & 443
+ss -ant | grep -E ':80|:443'
+
 ```
 
 計算網站服務的連線數(apache | nginx)
