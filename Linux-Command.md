@@ -30,6 +30,8 @@ find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" -ls |grep -v /st
 排除日期 分析日誌錯誤 排除重複 取得錯誤清單
 ```shell
 awk '{print substr($0,28)}' /var/opt/rh/rh-php73/log/php-fpm/cli-error.log | sort | uniq -c
+#只取Deprecated錯誤
+awk '($0 ~ /Deprecated/) {print substr($0,28)}' /var/opt/rh/rh-php73/log/php-fpm/www-error.log | sort | uniq -c
 ```
 
 正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
