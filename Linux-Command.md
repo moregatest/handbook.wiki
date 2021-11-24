@@ -65,6 +65,18 @@ awk '{c[$0]++}END{for(l in c){print c[l], l}}' <(find . -type f | xargs cat) | s
 //或者
 awk '{c[$0]++}END{for(l in c){print c[l], l}}' input.txt | sort -n
 ```
+**csv資料整理**
+```shell
+#掃描將當下目錄的csv檔案 將;取代成Tab
+find ./ -name "*.csv" | xargs sed -i "s/;/$(printf '\t')/g"
+#分析所有 csv 檔案 將裡面有 http 特徵的 解析出來並結合成一個檔案
+find ./ -name "*.csv" -exec grep "http" {} \; > /mnt/c/kompass2.csv
+#逐行分析 kompass2.csv 已tab分隔欄位 取出第一欄與第四欄 結合成另一個檔案
+awk 'BEGIN {FS="\t"}; {print $1 "\t" $4}' /mnt/c/kompass2.csv > /mnt/c/kompass3.csv
+#將各行排序 移除重複
+sort /mnt/c/kompass3.csv | uniq -u > /mnt/c/kompassv4.csv
+```
+
 Check bots success POSTs in apache access log
 ```shell
 awk '$6 ~ /POST/ && $9 ~ /500/ {print $1 " " $7}' /var/log/httpd/access_log | sort | uniq -c | sort -n | tail
