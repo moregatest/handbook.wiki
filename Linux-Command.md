@@ -141,6 +141,11 @@ ifconfig eth0 | grep -o -E '([[:xdigit:]]{1,2}:){5}[[:xdigit:]]{1,2}'
 tar -czvf update.tgz --newer-mtime="3 weeks ago" ./
 ```
 
+find new files & tar 
+```shell
+find /APP/ -type f -name "*.php" -newermt "2021-11-24 10:15:00" -exec tar -rvf /home/tung/php73Update.tar {} \;
+```
+
 恢復備份
 ```shell
 tar -zvxpf /home/xxx/backup_20190222.tgz -C /APP  
