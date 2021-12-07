@@ -1,26 +1,28 @@
 ```shell
-find /APP/readyscript/pc2-template/ -name "*.php" -exec grep -nH "pcc::str2sql(\$OBJ\['id'" {} \;
+find /xxx/ -name "*.php" -exec grep -nH "pcc::str2sql(\$OBJ\['id'" {} \;
 ```
 ```shell
-find /www/Main/inq.ready-market.com/ -name "*.php" -exec grep -nH "_SESSION\['cinfo'\]" {} \; > log
+find /xxx/ -name "*.php" -exec grep -nH "_SESSION\['cinfo'\]" {} \; > log
 ```
 ```shell
-find /APP/readyscript/pc2-template/ -name "*.php" -exec grep -nH "selfDomainURL" {} \;
+find /xxx/ -name "*.php" -exec grep -nH "selfDomainURL" {} \;
 ```
 ```shell
-find /APP/readyscript/pc2-template/ -name "*.php" -exec grep -nH "selfurl" {} \;
+find /xxx/ -name "*.php" -exec grep -nH "selfurl" {} \;
 ```
 大量取代
 ```shell
-find /APP/readyscript/pc2-template/ -name "*.php" | xargs sed -i 's/,selfDomainURL()/,pc::selfDomainURL()/g'
-find /APP/readyscript/pc2-template/customized-anko -name "*.php" | xargs sed -i 's/,selfurl()/,pc::selfURL()/g'
-find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/js files/src\/js/g'
-find /APP/readyscript/pc2-template/ -name "cart-js" | xargs sed -i 's/ilightbox.packed.js/ilightbox.js/g'
+find /APP/xxx/ -name "*.php" | xargs sed -i 's/,selfDomainURL()/,pc::selfDomainURL()/g'
+find /APP/xxx/ -name "*.php" | xargs sed -i 's/,selfurl()/,pc::selfURL()/g'
+find /APP/xxx/ -name "cart-js" | xargs sed -i 's/js files/src\/js/g'
+find /APP/xxx/ -name "cart-js" | xargs sed -i 's/ilightbox.packed.js/ilightbox.js/g'
+find /APP/xxx/ -name "history.show.php" |xargs sed -i 's/\$item\[sheet\]/\$item\['\''sheet'\''\]/g'
+
 ```
 搜尋某日之後的更新檔案 
 ```shell
 #濾掉有/storage 的檔案
-find /var/www/html/tung/globalize-front-laravel7/ -type f -newermt '2020-12-30' |grep -v /storage
+find /xxx/ -type f -newermt '2020-12-30' |grep -v /storage
 #加上時間判斷
 find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" |grep -v /storage
 #有時候系統時間跟winscp的時間並不會一致 所以要看正確時間 要加上 -ls
@@ -36,7 +38,7 @@ awk '($0 ~ /Deprecated/) {print substr($0,28)}' /var/opt/rh/rh-php73/log/php-fpm
 
 正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
 ```shell
-find /APP/readyscript/pc2-template -name "*.po" -exec grep -E -o 'msgid "[^"]+"' {} \;|grep -E -o '"[^"]+"' | sort |uniq > po.log
+find /xxx -name "*.po" -exec grep -E -o 'msgid "[^"]+"' {} \;|grep -E -o '"[^"]+"' | sort |uniq > po.log
 ```
 然後排序 字串最長者在上
 ```shell
