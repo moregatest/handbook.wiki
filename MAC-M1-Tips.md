@@ -49,3 +49,30 @@ Uninstall Redis and its files.
 brew uninstall redis
 rm ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 ```
+
+brew 管理\安裝
+```shell
+#安裝 Homebrew
+xcode-select --install
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+#安裝 MySQL
+#確認將要被安裝的版本：
+#terminal 輸入 brew info mysql 可以看到目前 homebrew 預設安裝的 mysql 版本
+mysql: stable [版本號]
+#(2.a) 安裝預設版本的 mysql：
+brew install mysql
+
+#(2.b) 安裝特定版本的 mysql
+brew install mysql@5.7
+
+#調出所有服務的狀態
+brew services list
+
+#啟動 mysql：
+#將要指定的版本號（5.7）加在 mysql 後方，前面還需加上 @
+brew services start mysql@5.7
+
+#結束 mysql：
+brew services stop mysql@5.7
+```
