@@ -1,3 +1,16 @@
+### 開箱後必做
+```
+#安裝 xcode
+xcode-select --install
+#安裝brew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+安裝完畢後 依照指示 將link掛上去 ex
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/tung/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+#安裝brew後 要安裝其他應用才方便
+```
+
 ### # 遠端 SSH 操作 Crontab 
 ```
 基於安全原因 MAC預設不允許Crontab操作 也不允許ssh遠端呼叫crontab
