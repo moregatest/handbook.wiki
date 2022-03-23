@@ -275,3 +275,8 @@ apps:
     pid_file: ./storage/app/queue.pid      
 
 ```
+### MYSQL編碼 兼容表情符號
+```
+utf8mb4
+utf8mb4_general_ci
+```
