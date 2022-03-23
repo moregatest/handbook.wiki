@@ -1,3 +1,4 @@
+### find範例
 ```shell
 find /xxx/ -name "*.php" -exec grep -nH "pcc::str2sql(\$OBJ\['id'" {} \;
 ```
@@ -10,7 +11,7 @@ find /xxx/ -name "*.php" -exec grep -nH "selfDomainURL" {} \;
 ```shell
 find /xxx/ -name "*.php" -exec grep -nH "selfurl" {} \;
 ```
-大量取代
+### 大量取代
 ```shell
 find /APP/xxx/ -name "*.php" | xargs sed -i 's/,selfDomainURL()/,pc::selfDomainURL()/g'
 find /APP/xxx/ -name "*.php" | xargs sed -i 's/,selfurl()/,pc::selfURL()/g'
@@ -19,7 +20,7 @@ find /APP/xxx/ -name "cart-js" | xargs sed -i 's/ilightbox.packed.js/ilightbox.j
 find /APP/xxx/ -name "history.show.php" |xargs sed -i 's/\$item\[sheet\]/\$item\['\''sheet'\''\]/g'
 
 ```
-搜尋某日之後的更新檔案 
+### 搜尋某日之後的更新檔案 
 ```shell
 #濾掉有/storage 的檔案
 find /xxx/ -type f -newermt '2020-12-30' |grep -v /storage
@@ -29,30 +30,30 @@ find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" |grep -v /storag
 find /var/www/html/wave/ -type f -newermt "2020-12-29 10:15:00" -ls |grep -v /storage
 ```
 
-排除日期 分析日誌錯誤 排除重複 取得錯誤清單
+### 排除日期 分析日誌錯誤 排除重複 取得錯誤清單
 ```shell
 cat /var/log/messages |grep php |awk '{print substr($0,43)}' | sort | uniq -c
 #只取Deprecated錯誤
 awk '($0 ~ /Deprecated/) {print substr($0,28)}' /var/opt/rh/rh-php73/log/php-fpm/www-error.log | sort | uniq -c
 ```
 
-正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
+### 正規搜尋某類型檔案內的字串 符合正則者 取出並去除重複 
 ```shell
 find /xxx -name "*.po" -exec grep -E -o 'msgid "[^"]+"' {} \;|grep -E -o '"[^"]+"' | sort |uniq > po.log
 ```
-然後排序 字串最長者在上
+#### 然後排序 字串最長者在上
 ```shell
 awk '{ print length(), $0 | "sort -nr" }' po.log|uniq  > po-all.log
 ```
-統計單文件重複行的次數 依次數多寡排序(降冪)
+#### 統計單文件重複行的次數 依次數多寡排序(降冪)
 ```shell
 sort ips.txt | uniq -c | sort -bgr 
 ```
-統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
+#### 統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過10次的IP
 ```shell
 awk '{print $4}' /cache/hcpu-2020-12-22.log  | sort | uniq -c | sort -n |awk '($1 > 10) {print  $2}' > /cache/block-ip.log
 ```
-統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過1次的IP 並查出國籍
+### 統計access_log中 ip出現的次數 由小排到大 並指顯示出現超過1次的IP 並查出國籍
 ```shell
 awk '{print $4}' /cache/hcpu-2020-12-23.log  | sort | uniq -c | sort -n |awk '($1 > 0) {print  $2}'| awk '{printf("%s - ", $1) ; system("geoiplookup \"" $1 "\"")}' > allip.log
 ```
@@ -60,14 +61,14 @@ awk '{print $4}' /cache/hcpu-2020-12-23.log  | sort | uniq -c | sort -n |awk '($
 ```shell
 awk '{print $4}' /cache/hcpu-2020-12-23.log  | sort | uniq -c | sort -n |awk '($1 > 50) {print  $2}'| awk '{printf("%s ", $1) ; system("geoiplookup \"" $1 "\"")}'| awk '{printf("%s %s \n",$1,$5)}'
 ```
-huge file 參考
+### huge file 參考
 https://stackoverflow.com/questions/11173868/efficient-sort-uniq-for-the-case-of-a-large-number-of-duplicates
 ```shell
 awk '{c[$0]++}END{for(l in c){print c[l], l}}' <(find . -type f | xargs cat) | sort -n
 //或者
 awk '{c[$0]++}END{for(l in c){print c[l], l}}' input.txt | sort -n
 ```
-**csv資料整理**
+### csv資料整理
 ```shell
 #掃描將當下目錄的csv檔案 將;取代成Tab
 find ./ -name "*.csv" | xargs sed -i "s/;/$(printf '\t')/g"
@@ -104,10 +105,12 @@ awk '$9 ~ /500/ {print $1 ","$7 ","$4}' /var/log/httpd/www.xxx.com.tw-access_log
 cat access-06.log |grep "test.dev.com" |grep "GET / " | grep "rps01"
 ```
 
+### 顯示crontab執行紀錄
+```
 grep CRON /var/log/syslog
 ```
-顯示crontab紀錄
-計算最大目錄 第一層目錄
+
+### 計算最大目錄 第一層目錄
 ```shell
 ls -l | grep ^d | awk '{print $9}' | xargs du -s | sort -n
 ```
@@ -124,20 +127,21 @@ sudo ln -sf /usr/local/n/versions/node/<VERSION>/bin/node /usr/bin/node
 sudo n latest
 ```
 
-指定route到pppoe並指定gateway
+### 指定route到pppoe並指定gateway
 ```shell
 http://www.cyberciti.biz/faq/linux-setup-default-gateway-with-route-command/
 ```
 
-取得IP
+### 取得IP
 ```shell
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
-取得 mac Address
+### 取得 mac Address
 ```shell
 ifconfig eth0 | grep -o -E '([[:xdigit:]]{1,2}:){5}[[:xdigit:]]{1,2}'
 ```
 
+### TAR備份
 備份修改過的檔案成update.tgz
 ```shell
 tar -czvf update.tgz --newer-mtime="3 weeks ago" ./
@@ -152,12 +156,8 @@ find /APP/ -type f -name "*.php" -newermt "2021-11-24 10:15:00" -exec tar -rvf /
 ```shell
 tar -zvxpf /home/xxx/backup_20190222.tgz -C /APP  
 ```
-TOP實用集錦
-```shell
-c - display absolute path of running process.
 
-```
-CURL檢查網站響應時間
+### CURL檢查網站響應時間
 ```shell
 curl -i -s -w '\nLookup time:\t%{time_namelookup}\nConnect time:\t%{time_connect}\nAppCon time:\t%{time_appconnect}\nRedirect time:\t%{time_redirect}\nPreXfer time:\t%{time_pretransfer}\nStartXfer time:\t%{time_starttransfer}\n\nTotal time:\t%{time_total}\n' -o /dev/null http://www.google.com
 ```
@@ -177,12 +177,12 @@ curl -Is https://www.hopak.com | grep -Fi HTTP/1.1
 ```shell
 curl 'https://www.tianyancha.com/company/2338476316' -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:87.0) Gecko/20100101 Firefox/87.0' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8' -H 'Accept-Language: en-US,en;q=0.5' --compressed -H 'Referer: https://www.tianyancha.com/search?key=%E5%B9%BF%E5%B7%9E%E5%B7%B4%E8%BE%BE%E7%B2%BE%E5%AF%86%E5%88%80%E5%85%B7%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8' -H 'Connection: keep-alive' -H 'Upgrade-Insecure-Requests: 1' -H 'Pragma: no-cache' -H 'Cache-Control: no-cache'  -x "http://203.91.121.212:3128"
 ```
-rsync 範例
+### rsync 範例
 ```shell
 rsync -avhr --include '*.php' --exclude 'pc2-template' -e "ssh -i /home/user/.ssh/user.pem" /APP/readyscript/ xxx@xxx.ec2.xxx.com:/APP/readyscript/
 ```
 
-netstat查詢proccess與連入ip
+### netstat查詢proccess與連入ip
 ```shell
 netstat -lantp | grep ESTABLISHED | awk '{print $7, $4, $5}' | sort -u |sed 's/[0-9]*\///g'
 #Listing Apache processes with ps
@@ -199,13 +199,13 @@ ss -ant | grep -E ':80|:443'
 
 ```
 
-計算網站服務的連線數(apache | nginx)
+### 計算網站服務的連線數(apache | nginx)
 ```
 netstat -ant | grep -E ':80|:443' | wc -l
 ss -ant | grep -E ':80|:443' | wc -l
 ```
 
-sqlite cli 匯出 csv
+### sqlite cli 匯出 csv
 ```shell
 sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Content\"" > out.csv
 ```
@@ -221,7 +221,7 @@ laravel專案檔案目錄權限一鍵安裝
 https://github.com/arieltoledo/larafolder
 ```
 
-Wget
+### Wget
 ```shell
 wget -r -l4 –spider –delete-after –user-agent=”iOS 4_3 – iPhone – Safari 533.17.9″ –timeout=20 --follow-tags=a -D xxx.com.tw https://www.xxx.com.tw
 
