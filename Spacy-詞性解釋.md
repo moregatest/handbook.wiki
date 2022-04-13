@@ -17,4 +17,23 @@ MONEY	Monetary values, including unit.	貨幣價值
 QUANTITY	Measurements, as of weight or distance.	度量單位
 ORDINAL	“first”, “second”, etc.	序數詞
 CARDINAL	Numerals that do not fall under another type.	數量詞
+ADJ:形容詞，例如大，舊，綠色，難以理解，第一個
+ADP:位置，例如在期間
+ADV:副詞，例如非常，明天，下來，哪裡，那裡
+AUX:輔助，例如是，已經(完成)，將會(要做)，應該(要做)
+CONJ:連詞，例如和，或，但
+CCONJ:協調並列，例如和，或，但
+DET:確定者，例如一個
+INTJ:感嘆詞，例如psst，ouch，bravo，你好
+NOUN:名詞，例如女孩，貓，樹，空氣，美女
+NUM:數字，例如1，2017，一，七十七，IV，MMXIV
+PART:粒子，例如不是
+PRON:代詞，例如，我，你，他，她，自己，自己，某人
+PROPN:專有名詞，例如瑪麗，約翰，倫敦，北約，HBO
+PUNCT:標點符號，例如。，(，)，？
+SCONJ:從屬連詞，例如如果，那麼，那
+SYM:符號，例如$，％，§，©，+，−，×，÷，=，:)，oji
+VERB:動詞，例如奔跑，奔跑，奔跑，吃，吃，吃
+X:其他，例如sfpksdpsxmsa
+SPACE:空格
 ```
