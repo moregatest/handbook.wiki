@@ -1,3 +1,4 @@
+```
 PERSON	People, including fictional.	人物
 NORP	Nationalities or religious or political groups.	國家、宗教、政治團體
 FAC	Buildings, airports, highways, bridges, etc.	建築、機場、高速公路、橋樑等
@@ -16,3 +17,4 @@ MONEY	Monetary values, including unit.	貨幣價值
 QUANTITY	Measurements, as of weight or distance.	度量單位
 ORDINAL	“first”, “second”, etc.	序數詞
 CARDINAL	Numerals that do not fall under another type.	數量詞
+```
