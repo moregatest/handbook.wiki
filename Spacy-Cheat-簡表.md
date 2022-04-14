@@ -1,3 +1,4 @@
+## POS（詞性）
 ```
 PERSON	People, including fictional.	人物
 NORP	Nationalities or religious or political groups.	國家、宗教、政治團體
@@ -37,3 +38,33 @@ VERB:動詞，例如奔跑，奔跑，奔跑，吃，吃，吃
 X:其他，例如sfpksdpsxmsa
 SPACE:空格
 ```
+
+## 詞形還原(Lemmatization)
+```
+import spacy
+nlp = spacy.load("en_core_web_sm")
+doc = nlp("The cat is on the table")
+for token in doc:
+print(f"{token.text} --- lemma: {token.lemma_}")
+
+# The --- lemma: the
+# cat --- lemma: cat
+# is --- lemma: be
+# on --- lemma: on
+# the --- lemma: the
+# table --- lemma: table
+```
+
+## 命名實體識別 (NER)
+```
+#命名實體識別是指在文本中標記命名的「真實世界」對象，例如人、公司或位置
+import spacy
+nlp = spacy.load("en_core_web_sm")
+doc = nlp("Elon Musk cofounded the electronic-payment firm PayPal and formed SpaceX.")
+for ent in doc.ents:
+print(ent.text, ent.start_char, ent.end_char, ent.label_)
+
+# Elon Musk 0 9 PERSON
+# PayPal 48 54 ORG
+```
+
