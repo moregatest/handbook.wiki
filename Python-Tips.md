@@ -14,3 +14,10 @@ https://docs.pytest.org/en/latest/how-to/usage.html#specifying-tests-selecting-t
 ```
 https://github.com/arc298/instagram-scraper
 ```
+
+## jupyter-notebook
+```
+https://mljar.com/blog/how-to-use-jupyter-notebook/
+https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet
+
+```
