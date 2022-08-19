@@ -280,3 +280,8 @@ apps:
 utf8mb4
 utf8mb4_general_ci
 ```
+
+### cat + xargs + python cli 範例
+```shell
+cat data/teDomain2.list | xargs -L1 -P2 python -m src.siteinfo.cli -vv -s
+```
