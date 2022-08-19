@@ -283,5 +283,6 @@ utf8mb4_general_ci
 
 ### cat + xargs + python cli 範例
 ```shell
+#其中 -P2 代表同時開兩個線程 如果是 -P0 就是代表無限開火 慎用
 cat data/teDomain2.list | xargs -L1 -P2 python -m src.siteinfo.cli -vv -s
 ```
