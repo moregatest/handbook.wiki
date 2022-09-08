@@ -29,3 +29,158 @@ https://packaging.python.org/en/latest/guides/distributing-packages-using-setupt
 python -m pip install -e .
 
 ```
+
+## CONDA
+```shell
+Anaconda指令集
+
+查詢Anaconda版本
+
+輸入: conda -V
+
+輸入: conda --version
+
+ 
+
+更新Anaconda版本
+
+輸入: conda update conda
+
+ 
+
+更新Spyder版本
+
+輸入: conda update spyder
+
+ 
+
+查詢某套件能否通過conda指令來安裝 (ex: numpy套件)
+
+輸入: conda search numpy
+
+ 
+
+Anaconda創建虛擬環境 (ex: 環境名稱設置為testEnv)
+
+輸入: conda create --name testEnv python=3.6
+
+輸入: conda create -n testEnv python=3.6
+
+〈補充1〉建置環境還可額外透過anaconda預先安裝基本套件指令參考如下
+
+輸入: conda create --name testEnv python=3.6 anaconda
+
+〈補充2〉將環境建置於指定目錄下指令參考如下，而啟動環境指令則改為activate D:\20200120\testEnv
+
+輸入: conda create --prefix=D:\20200120\testEnv python=3.6 anaconda
+
+ 
+
+查詢已建立的所有虛擬環境清單
+
+輸入: conda env list
+
+輸入: conda info --envs
+
+輸入: conda info -e
+
+ 
+
+複製已建立的某虛擬環境 (ex: 複製原有虛擬環境testEnv, 並建立testEnv2)
+
+輸入: conda create --name testEnv2 --clone testEnv
+
+輸入: conda create --n testEnv2 --clone testEnv
+
+ 
+
+查詢已建立的虛擬環境, 可被安裝的所有套件清單及其各版本顯示
+
+輸入: conda search --full --name testEnv
+
+輸入: conda search --full -n testEnv
+
+ 
+
+啟動已建好的虛擬環境
+
+輸入: activate testEnv
+
+✮注意✮ Anaconda新版本(2019.10以後)要加入conda指令在前面
+
+輸入: conda activate testEnv
+
+ 
+
+查詢當前已啟動虛擬環境的Python版本
+
+輸入: python --version
+
+ 
+
+查詢當前已啟動的虛擬環境
+
+輸入: conda info -envis
+
+ 
+
+查詢已啟動的虛擬環境, 已安裝的套件清單及版本
+
+輸入: conda list
+
+ 
+
+在已啟動的虛擬環境下安裝所需套件 (ex: numpy套件)
+
+輸入: conda install numpy
+
+ 
+
+對於無法透過conda指令來安裝的套件, 可透過pip指令來協助安裝 (ex: numpy套件)
+
+輸入: pip install numpy
+
+ 
+
+使用pip指令安裝特定版本的套件(ex: numpy套件)
+
+輸入: pip install numpy==1.13.3
+
+ 
+
+退出虛擬環境
+
+輸入: deactivate
+
+✮注意✮ Anaconda新版本(2019.10以後)要加入conda指令在前面
+
+輸入: conda deactivate
+
+ 
+
+刪除現有的虛擬環境所有設置及已安裝的所有套件
+
+輸入: conda remove --name testEnv --all
+
+輸入: conda remove -n testEnv --all
+
+〈補充1〉刪除先前建置於指定目錄或者其他硬碟下的虛擬環境及已安裝的所有套件
+
+輸入: conda remove --prefix=D:\20200120\testEnv --all
+
+ 
+
+刪除特定虛擬環境的某套件 (ex: numpy套件)
+
+輸入: conda remove --name testEnv numpy
+
+輸入: conda remove -n testEnv numpy
+
+ 
+
+刪除整個虛擬環境
+
+輸入: conda env remove --name testEnv
+
+輸入: conda env remove -n testEnv
+```
