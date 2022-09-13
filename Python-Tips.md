@@ -19,6 +19,8 @@ https://github.com/arc298/instagram-scraper
 ```
 https://mljar.com/blog/how-to-use-jupyter-notebook/
 https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet
+#必裝 panda dataframe table外掛
+python -m pip install itables
 ```
 
 ## Setup Tools
