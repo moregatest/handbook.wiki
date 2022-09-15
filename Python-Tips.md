@@ -25,6 +25,8 @@ https://mljar.com/blog/how-to-use-jupyter-notebook/
 https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet
 #必裝 panda dataframe table外掛
 python -m pip install itables
+#必用 圖表支援
+https://lets-plot.org/pages/charts.html?highlight=scatter
 ```
 
 ## Setup Tools
