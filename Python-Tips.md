@@ -27,6 +27,8 @@ https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet
 python -m pip install itables
 #必用 圖表支援
 https://lets-plot.org/pages/charts.html?highlight=scatter
+#SQL轉Panda
+https://sql2pandas.pythonanywhere.com/
 ```
 
 ## Setup Tools
