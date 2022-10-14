@@ -30,6 +30,10 @@ https://lets-plot.org/pages/charts.html?highlight=scatter
 #SQL轉Panda
 https://sql2pandas.pythonanywhere.com/
 ```
+```SHELL
+#開啟不需要token或者密碼的jupyterlab 
+python -m jupyterlab --ip=* --NotebookApp.token='' --NotebookApp.password=''
+```
 
 ## Setup Tools
 ```
