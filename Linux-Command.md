@@ -205,6 +205,12 @@ netstat -ant | grep -E ':80|:443' | wc -l
 ss -ant | grep -E ':80|:443' | wc -l
 ```
 
+### sqlite 修復 
+```shell
+#database disk image is malformed
+sqlite3 broken.db ".recover" | sqlite3 new.db
+```
+
 ### sqlite cli 匯出 csv
 ```shell
 sqlite3 -header -csv D:\LocoyV9\Data\1630\SpiderResult.db3 "SELECT * FROM \"Content\"" > out.csv
