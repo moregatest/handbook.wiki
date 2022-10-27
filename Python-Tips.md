@@ -29,6 +29,9 @@ python -m pip install itables
 https://lets-plot.org/pages/charts.html?highlight=scatter
 #SQL轉Panda
 https://sql2pandas.pythonanywhere.com/
+#TO WebApp
+https://github.com/mljar/mercury
+https://github.com/gradio-app/gradio
 ```
 ```SHELL
 #開啟不需要token或者密碼的jupyterlab 
