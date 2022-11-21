@@ -1,3 +1,19 @@
+## chalice
+```python
+https://github.com/aws/chalice
+
+#本地端啟動伺服器
+chalice local 
+
+#新增專案
+chalice new-project [專案名稱]
+
+#部屬專案 to AWS
+chalice deploy
+
+
+```
+
 ## 初始化專案
 ```
 https://github.com/pypa/sampleproject
