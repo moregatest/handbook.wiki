@@ -13,6 +13,27 @@ chalice new-project [專案名稱]
 #部屬專案 to AWS
 chalice deploy
 
+#api-gateway & lambda 細節設定
+https://aws.github.io/chalice/topics/configfile.html
+
+#進階佈署方式 - CDK
+需要另外安裝 CDK 語法複雜
+https://aws.github.io/chalice/tutorials/cdk.html
+
+#進階佈署方式 - Terraform
+https://aws.github.io/chalice/topics/tf.html
+
+#進階佈署方式 - CloudFormation
+不支援s3_event佈署 感覺有點式微
+https://aws.github.io/chalice/topics/cfn.html
+
+#chalice 搭配linux可執行指令 (ex:httpx)
+來源:https://github.com/projectdiscovery/httpx
+專案目錄下建立 vendor 
+將httpx拷貝放進去 就可以利用如下方式 取得執行結果 
+_tmp = os.popen(cmd).read()
+命令路徑直接指定跟目錄即可 ex:
+cmd = f"echo '{url}' | ./httpx -silent -title -random-agent -ip -content-length -status-code -web-server -cdn -json -no-color -tech-detect -follow-redirects -no-fallback -asn -rt"
 
 ```
 
