@@ -17,10 +17,11 @@ chalice deploy
 https://aws.github.io/chalice/topics/configfile.html
 
 #進階佈署方式 - CDK
-需要另外安裝 CDK 語法複雜
+需要另外安裝 CDK 語法複雜 但可能是支援最全面的
 https://aws.github.io/chalice/tutorials/cdk.html
 
 #進階佈署方式 - Terraform
+跨平台 好像有點意思
 https://aws.github.io/chalice/topics/tf.html
 
 #進階佈署方式 - CloudFormation
