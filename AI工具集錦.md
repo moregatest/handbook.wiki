@@ -24,6 +24,16 @@
    - **來源**: [oha](https://github.com/hatoo/oha)
 
 
+7. **html2text**
+   - 網站壓力測試
+   - **來源**: [html2text](https://github.com/Alir3z4/html2text/blob/master/docs/how_it_works.md)
+   - **用法**: `python -m html2text --ignore-images`
+
+
+
+
+
+
 #### 整合範例
 
 假設你想從一個網頁中提取特定的文章，然後對其進行令牌計數和摘要。你可以使用以下命令：
