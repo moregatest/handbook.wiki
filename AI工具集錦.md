@@ -25,7 +25,7 @@
 
 
 7. **html2text**
-   - 網站壓力測試
+   - 網頁轉markdown 這個作者很調皮 readme用舊的 然後偷偷加一堆新功能 可以排除連結和圖片 
    - **來源**: [html2text](https://github.com/Alir3z4/html2text/blob/master/docs/how_it_works.md)
    - **用法**: `python -m html2text --ignore-images`
 
