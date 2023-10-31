@@ -50,4 +50,8 @@ cat clean_article.txt | ttok -t 4000 > truncated_article.txt
 
 # 使用llm生成摘要
 cat truncated_article.txt | llm --system 'summary bullet points' > summary.txt
+
+# html2text 示範
+wget -qO- "https://www.anko.com.tw" | python -m html2text --ignore-images
+
 ```
