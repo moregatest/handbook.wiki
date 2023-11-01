@@ -29,7 +29,10 @@
    - **來源**: [html2text](https://github.com/Alir3z4/html2text/blob/master/docs/how_it_works.md)
    - **用法**: `python -m html2text --ignore-images`
 
-
+8. **TTS**
+   - 文字轉聲音 已經做到可以參考你輸入的語音 輸出模仿的語音
+   - **來源**: [TTS](https://github.com/coqui-ai/TTS)
+   - **DMEO**: [huggingface](https://huggingface.co/spaces/coqui/xtts)
 
 
 
