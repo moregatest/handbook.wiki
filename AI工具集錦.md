@@ -36,7 +36,7 @@
 9. **sqlite-utils**
    - Python開發的sqlite萬用瑞士刀
    - **來源**: [sqlite-utils](https://github.com/simonw/sqlite-utils)
-   - **文件**: [cli-reference](https://sqlite-utils.datasette.io/en/stable/cli-reference.html#insert-files)
+   - **文件**: [cli-reference](https://sqlite-utils.datasette.io/en/stable/cli-reference.html#insert-files) | [inserting-data-from-files](https://sqlite-utils.datasette.io/en/stable/cli.html#inserting-data-from-files)
 
 
 
