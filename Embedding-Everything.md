@@ -20,7 +20,7 @@
 3. **Collection Detection and Filtering**
    - **Objective**: 識別出有效的資料集合。
    - **Method**:
-     - **Automatic Detection from Folders**: 依照場景需求,透過自動化工具或腳本從檔案目錄中辨識並標記collections,需支援長文
+     - **Automatic Detection from Folders**: 依照場景需求,透過自動化工具或腳本從檔案目錄中辨識並標記collections,需支援長文Embeding
       - **txt**: 文字檔案Embedding索引 (最初階文檔)
       - **list**: 網址集合Embedding索引 (適用於網頁資料分析,參考)
       - **[wav|mp3]**: 聲音轉文字再做Embedding索引 (適用於訪談內容或者youtube語音內容)
