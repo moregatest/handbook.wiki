@@ -66,6 +66,6 @@ cat truncated_article.txt | llm --system 'summary bullet points' > summary.txt
 wget -qO- "https://www.anko.com.tw" | python -m html2text --ignore-images --ignore-links --ignore-emphasi
 
 #完整示範
-wget -qO- "https://www.wisepioneer.com.tw/deputy/product.php" | python -m html2text --ignore-images --ignore-links --ignore-emphasi | llm -t b2bkeywordExtract
+wget -qO- "https://xxx.com/deputy/product.php" | python -m html2text --ignore-images --ignore-links --ignore-emphasi | llm -t b2bkeywordExtract
 
 ```
