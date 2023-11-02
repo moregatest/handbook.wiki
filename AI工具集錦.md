@@ -63,6 +63,9 @@ cat clean_article.txt | ttok -t 4000 > truncated_article.txt
 cat truncated_article.txt | llm --system 'summary bullet points' > summary.txt
 
 # html2text 示範
-wget -qO- "https://www.anko.com.tw" | python -m html2text --ignore-images
+wget -qO- "https://www.anko.com.tw" | python -m html2text --ignore-images --ignore-links --ignore-emphasi
+
+#完整示範
+wget -qO- "https://www.wisepioneer.com.tw/deputy/product.php" | python -m html2text --ignore-images --ignore-links --ignore-emphasi | llm -t b2bkeywordExtract
 
 ```
