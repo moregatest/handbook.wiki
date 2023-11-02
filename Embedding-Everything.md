@@ -24,6 +24,7 @@
       - **txt**: 文字檔案Embedding索引 (最初階文檔)
       - **list**: 網址集合Embedding索引 (適用於網頁資料分析,參考)
       - **[wav|mp3]**: 聲音轉文字再做Embedding索引 (適用於訪談內容或者youtube語音內容)
+      - **[png|jpeg|jpg]**: 圖片直接轉Embedding (整理圖片或者抓取與內容相關圖片) 
      - **Filtering**: 從自動檢測的collections中，篩選出需要的或符合條件的集合。
 
 4. **Prompt from Collections**
