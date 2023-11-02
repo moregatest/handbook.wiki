@@ -1,4 +1,4 @@
-![Embedding Everything](https://github.com/moregatest/handbook/blob/master/Embedding-Everything.png?raw=true)
+![Embedding Everything](https://github.com/moregatest/handbook/blob/master/Embedding-EverythingV2.png?raw=true)
 
 1. **Embedding Everything**
    - **Objective**: 整合所有可用的資料源。
