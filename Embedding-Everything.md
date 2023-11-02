@@ -23,7 +23,7 @@
      - **Automatic Detection from Folders**: 依照場景需求,透過自動化工具或腳本從檔案目錄中辨識並標記collections,需支援長文
       - **txt**: 文字檔案Embedding索引 (最初階文檔)
       - **list**: 網址集合Embedding索引 (適用於網頁資料分析,參考)
-      - **[wav|mp3]**: 聲音轉文藝Embedding索引 (適用於訪談內容或者youtube語音內容)
+      - **[wav|mp3]**: 聲音轉文字再做Embedding索引 (適用於訪談內容或者youtube語音內容)
      - **Filtering**: 從自動檢測的collections中，篩選出需要的或符合條件的集合。
 
 4. **Prompt from Collections**
