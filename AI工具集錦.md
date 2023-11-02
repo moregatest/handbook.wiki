@@ -33,11 +33,16 @@
    - 文字轉聲音 已經做到可以參考你輸入的語音 輸出模仿的語音
    - **來源**: [TTS](https://github.com/coqui-ai/TTS)
    - **DMEO**: [huggingface](https://huggingface.co/spaces/coqui/xtts)
+
 9. **sqlite-utils**
    - Python開發的sqlite萬用瑞士刀
    - **來源**: [sqlite-utils](https://github.com/simonw/sqlite-utils)
    - **文件**: [cli-reference](https://sqlite-utils.datasette.io/en/stable/cli-reference.html#insert-files) | [inserting-data-from-files](https://sqlite-utils.datasette.io/en/stable/cli.html#inserting-data-from-files)
 
+10. **Whisper**
+   - 文字轉聲音 已經做到可以參考你輸入的語音 輸出模仿的語音
+   - **來源**: [whisper](https://github.com/openai/whisper)
+   - **DMEO**: `whisper japanese.wav --language Japanese`
 
 
 
