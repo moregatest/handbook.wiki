@@ -4,7 +4,7 @@
    - **來源**: [GitHub - simonw/ttok](https://github.com/simonw/ttok)
 
 2. **shot-scraper**
-   - **功能**: 使用Playwright從命令行抓取網頁。
+   - **功能**: 使用Playwright從命令行抓取網頁,已經支援移除自動跳出的(Content Security Policy)宣告
    - **來源**: [shot-scraper.datasette.io](https://shot-scraper.datasette.io/en/stable/)
 
 3. **Readability.js with shot-scraper**
@@ -22,7 +22,6 @@
 6. **oha**
    - 網站壓力測試
    - **來源**: [oha](https://github.com/hatoo/oha)
-
 
 7. **html2text**
    - 網頁轉markdown 這個作者很調皮 readme用舊的 然後偷偷加一堆新功能 可以排除連結和圖片 
