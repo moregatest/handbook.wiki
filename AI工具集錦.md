@@ -54,8 +54,8 @@ $ cat myfile.html | trafilatura
 # alternative syntax
 $ < myfile.html trafilatura
 
-# use a custom download utility and pipe it to trafilatura
-$ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura
+# 解析該網頁的主要內容 並保留連結（markdown格式）
+$ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
 ```
 
 #### 整合範例
