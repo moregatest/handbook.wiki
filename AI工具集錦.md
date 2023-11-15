@@ -43,7 +43,20 @@
    - **來源**: [whisper](https://github.com/openai/whisper)
    - **DMEO**: `whisper japanese.wav --language Japanese`
 
+11. **Trafilatura**
+   - 爬蟲＋網頁主要內容解析
+   - **來源**: [Trafilatura](https://github.com/adbar/trafilatura)
+   - **DMEO**: 
+```bash
+# use the contents of an already existing file
+$ cat myfile.html | trafilatura
 
+# alternative syntax
+$ < myfile.html trafilatura
+
+# use a custom download utility and pipe it to trafilatura
+$ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura
+```
 
 #### 整合範例
 
