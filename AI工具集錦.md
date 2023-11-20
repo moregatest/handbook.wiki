@@ -1,10 +1,12 @@
 
+
+
 1. **ttok**
    - **功能**: 文本基於令牌的計數和截斷。
    - **來源**: [GitHub - simonw/ttok](https://github.com/simonw/ttok)
 
 2. **shot-scraper**
-   - **功能**: 使用Playwright從命令行抓取網頁,已經支援移除自動跳出的(Content Security Policy)宣告
+   - **功能**: 使用Playwright從命令行抓取網頁, 已支援移除自動跳出的Content Security Policy宣告。
    - **來源**: [shot-scraper.datasette.io](https://shot-scraper.datasette.io/en/stable/)
 
 3. **Readability.js with shot-scraper**
@@ -12,51 +14,60 @@
    - **來源**: [til.simonwillison.net](https://til.simonwillison.net/shot-scraper/readability)
 
 4. **CLI tools for LLMs**
-   - **功能**: 包括`llm`（用於與OpenAI API交互）、`ttok`和`strip-tags`（用於去除HTML標籤）。
+   - **功能**: 包括`llm`（用於與OpenAI API交互）、`ttok`和`strip-tags`（用於去除HTML標籤）的命令行工具。
    - **來源**: [simonwillison.net](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 
-5. **visidata** 
-   - console端通吃 csv xslx sqlite的資料讀取器
+5. **visidata**
+   - **功能**: console端通吃 csv, xslx, sqlite 的資料讀取器。
    - **來源**: [visidata](https://www.visidata.org/docs/)
 
 6. **oha**
-   - 網站壓力測試
+   - **功能**: 網站壓力測試工具。
    - **來源**: [oha](https://github.com/hatoo/oha)
 
 7. **html2text**
-   - 網頁轉markdown 這個作者很調皮 readme用舊的 然後偷偷加一堆新功能 可以排除連結和圖片 
+   - **功能**: 網頁轉markdown。作者在readme中未完全列出所有新功能，例如可排除連結和圖片。
    - **來源**: [html2text](https://github.com/Alir3z4/html2text/blob/master/docs/how_it_works.md)
    - **用法**: `python -m html2text --ignore-images`
 
 8. **TTS**
-   - 文字轉聲音 已經做到可以參考你輸入的語音 輸出模仿的語音
+   - **功能**: 文字轉聲音，支援根據輸入語音模仿輸出。
    - **來源**: [TTS](https://github.com/coqui-ai/TTS)
-   - **DMEO**: [huggingface](https://huggingface.co/spaces/coqui/xtts)
+   - **DEMO**: [huggingface](https://huggingface.co/spaces/coqui/xtts)
 
 9. **sqlite-utils**
-   - Python開發的sqlite萬用瑞士刀
+   - **功能**: Python開發的sqlite萬用瑞士刀。
    - **來源**: [sqlite-utils](https://github.com/simonw/sqlite-utils)
    - **文件**: [cli-reference](https://sqlite-utils.datasette.io/en/stable/cli-reference.html#insert-files) | [inserting-data-from-files](https://sqlite-utils.datasette.io/en/stable/cli.html#inserting-data-from-files)
 
 10. **Whisper**
-   - 聲音轉文字
-   - **來源**: [whisper](https://github.com/openai/whisper)
-   - **DMEO**: `whisper japanese.wav --language Japanese`
+    - **功能**: 聲音轉文字。
+    - **來源**: [whisper](https://github.com/openai/whisper)
+    - **DEMO**: `whisper japanese.wav --language Japanese`
+11. **Parsel** 
+    - **功能**: 擷取html內容 用xpath
+    - **來源**: [parsel-cli](https://github.com/rmax/parsel-cli) | [參考文件](https://parsel.readthedocs.io/en/latest/usage.html#command-line-interface-tools)
+    - **DEMO**: 
+      ```bash
+      parsel https://www.appliedmaterials.com/us/en/about.html -x "//div[1]/div[2]/div/div/div/div/div[1]/div/div[3]/div[2]" | python -m html2text --ignore-images --ignore-links --ignore-emphasi
+      ```
 
-11. **Trafilatura**
-   - 爬蟲＋網頁主要內容解析
-   - **來源**: [Trafilatura](https://github.com/adbar/trafilatura)
-   - **DMEO**: 
-```bash
-# use the contents of an already existing file
-$ cat myfile.html | trafilatura
+12. **Trafilatura**
+    - **功能**: 爬蟲＋網頁主要內容解析工具。
+    - **來源**: [Trafilatura](https://github.com/adbar/trafilatura)
+    - **DEMO**: 
+      ```bash
+      # use the contents of an already existing file
+      $ cat myfile.html | trafilatura
 
-# alternative syntax
-$ < myfile.html trafilatura
+      # alternative syntax
+      $ < myfile.html trafilatura
 
-# 解析該網頁的主要內容 並保留連結（markdown格式）
-$ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
-```
+      # 解析該網頁的主要內容 並保留連結（markdown格式）
+      $ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
+      ```
+
+
 
 #### 整合範例
 
