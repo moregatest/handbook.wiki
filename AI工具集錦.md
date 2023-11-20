@@ -1,6 +1,4 @@
 
-
-
 1. **ttok**
    - **功能**: 文本基於令牌的計數和截斷。
    - **來源**: [GitHub - simonw/ttok](https://github.com/simonw/ttok)
@@ -44,6 +42,7 @@
     - **功能**: 聲音轉文字。
     - **來源**: [whisper](https://github.com/openai/whisper)
     - **DEMO**: `whisper japanese.wav --language Japanese`
+
 11. **Parsel** 
     - **功能**: 擷取html內容 用xpath
     - **來源**: [parsel-cli](https://github.com/rmax/parsel-cli) | [參考文件](https://parsel.readthedocs.io/en/latest/usage.html#command-line-interface-tools)
