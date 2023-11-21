@@ -91,4 +91,8 @@ wget -qO- "https://www.anko.com.tw" | python -m html2text --ignore-images --igno
 #完整示範
 wget -qO- "https://xxx.com/deputy/product.php" | python -m html2text --ignore-images --ignore-links --ignore-emphasi | llm -t b2bkeywordExtract
 
+#WSL UBUNTU環境下調出chrome一周內瀏覽的網址紀錄 
+cd /mnt/c/Users/{username}/AppData/Local/Google/Chrome/User\ Data/Default/
+sqlite-utils History "select url, title, last_visit_time from urls where datetime(last_visit_time/1000000-11644473600, 'unixepoch', 'localtime') >= date('now', 'weekday 0', '-7 days') ORDER BY last_visit_time desc" | jq
+
 ```
