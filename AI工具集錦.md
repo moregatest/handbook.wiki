@@ -65,8 +65,16 @@
       # 解析該網頁的主要內容 並保留連結（markdown格式）
       $ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
       ```
-
-
+13. **WarcDB**
+    - **功能**: 分析warc網頁資料工具 繼承自sqlite-utils。
+    - **來源**: [WarcDB](https://github.com/Florents-Tselai/WarcDB)
+    - **DEMO**: 
+      ```
+      #爬一個站 集成一個warc檔案 檔案名稱會是 xxx.warc.gz
+      wget --warc-file xxx --random-wait -r -p -e robots=off -U mozilla --reject-regex ".*search.*" https://www.xxx.com.tw/en/     
+      #轉成sqlite資料庫
+      warcdb import xxx.warc.db xxx.warc.gz      
+      ```
 
 #### 整合範例
 
@@ -94,5 +102,8 @@ wget -qO- "https://xxx.com/deputy/product.php" | python -m html2text --ignore-im
 #WSL UBUNTU環境下調出chrome一周內瀏覽的網址紀錄 
 cd /mnt/c/Users/{username}/AppData/Local/Google/Chrome/User\ Data/Default/
 sqlite-utils History "select url, title, last_visit_time from urls where datetime(last_visit_time/1000000-11644473600, 'unixepoch', 'localtime') >= date('now', 'weekday 0', '-7 days') ORDER BY last_visit_time desc" | jq
+
+#用trafilatura自動解析網站sitemap給出清單 再過濾網址特徵
+trafilatura --sitemap "https://www.xxx.com.tw/" --list |grep "https://www.xxx.com.tw/en/"
 
 ```
