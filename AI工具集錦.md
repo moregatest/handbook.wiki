@@ -65,16 +65,18 @@
       # 解析該網頁的主要內容 並保留連結（markdown格式）
       $ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
       ```
-13. **WarcDB**
-    - **功能**: 分析warc網頁資料工具 繼承自sqlite-utils。
-    - **來源**: [WarcDB](https://github.com/Florents-Tselai/WarcDB)
-    - **DEMO**: 
-      ```
-      #爬一個站 集成一個warc檔案 檔案名稱會是 xxx.warc.gz
-      wget --warc-file xxx --random-wait -r -p -e robots=off -U mozilla --reject-regex ".*search.*" https://www.xxx.com.tw/en/     
-      #轉成sqlite資料庫
-      warcdb import xxx.warc.db xxx.warc.gz      
-      ```
+13. **Pipreqs**
+    - **功能**: 分析專案目錄產生 requirements.txt
+    - **來源**: [Pipreqs](https://github.com/bndr/pipreqs)
+
+14. **Pipreqs**
+    - **功能**: 分析專案目錄產生 requirements.txt
+    - **來源**: [Pipreqs](https://github.com/bndr/pipreqs)
+
+14. **tmate**
+    - **功能**: 生成臨時網域 讓信任端用ssh連線近來
+    - **來源**: [tmate](https://tmate.io/)
+
 
 #### 整合範例
 
