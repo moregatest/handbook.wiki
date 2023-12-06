@@ -14,6 +14,11 @@
 4. **CLI tools for LLMs**
    - **功能**: 包括`llm`（用於與OpenAI API交互）、`ttok`和`strip-tags`（用於去除HTML標籤）的命令行工具。
    - **來源**: [simonwillison.net](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
+   - pipx安裝:
+      ```bash
+      # For 0.12 
+      pipx install llm  --force --pip-args="aiohttp==3.9.0b0" --pip-args="numpy"
+      ```
 
 5. **visidata**
    - **功能**: console端通吃 csv, xslx, sqlite 的資料讀取器。
