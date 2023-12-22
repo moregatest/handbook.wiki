@@ -70,19 +70,16 @@
       # 解析該網頁的主要內容 並保留連結（markdown格式）
       $ wget -qO- "https://de.creativecommons.org/index.php/was-ist-cc/" | trafilatura --link
       ```
+
 13. **Pipreqs**
     - **功能**: 分析專案目錄產生 requirements.txt
     - **來源**: [Pipreqs](https://github.com/bndr/pipreqs)
 
-14. **Pipreqs**
-    - **功能**: 分析專案目錄產生 requirements.txt
-    - **來源**: [Pipreqs](https://github.com/bndr/pipreqs)
-
-15. **tmate**
+14. **tmate**
     - **功能**: 生成臨時網域 讓信任端用ssh連線近來
     - **來源**: [tmate](https://tmate.io/)
 
-16. **steampipe - SQLITE外掛之王**
+15. **steampipe - SQLITE外掛之王**
     - **來源**: [steampipe](https://hub.steampipe.io/plugins)
 
 
