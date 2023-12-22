@@ -78,9 +78,12 @@
     - **功能**: 分析專案目錄產生 requirements.txt
     - **來源**: [Pipreqs](https://github.com/bndr/pipreqs)
 
-14. **tmate**
+15. **tmate**
     - **功能**: 生成臨時網域 讓信任端用ssh連線近來
     - **來源**: [tmate](https://tmate.io/)
+
+16. **steampipe - SQLITE外掛之王**
+    - **來源**: [steampipe](https://hub.steampipe.io/plugins)
 
 
 #### 整合範例
