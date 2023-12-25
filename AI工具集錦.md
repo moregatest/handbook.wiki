@@ -82,6 +82,20 @@
 15. **steampipe - SQLITE外掛之王**
     - **來源**: [steampipe](https://hub.steampipe.io/plugins)
 
+16. **simpleaichat
+    - **來源**: [simpleaichat](https://github.com/minimaxir/simpleaichat) 
+
+    - **簡介**：
+     - simpleaichat 是一個 Python 包，用於輕鬆地與聊天應用（如 ChatGPT 和 GPT-4）進行交互。它具有強大的功能，並且代碼複雜性低。
+
+    - **特點**：
+     - **簡化的聊天創建**：只需幾行代碼即可創建和運行聊天。
+     - **優化的工作流程**：最小化使用的代幣數量，降低成本和延遲。
+     - **支持多重獨立聊天**：可以同時運行多個獨立的聊天。
+     - **代碼簡潔**：無需深入代碼即可理解其運作原理。
+     - **支持異步和工具使用**：包括流式響應和工具的異步支持。
+     - **複雜工作流程的創建能力**：例如創建代理（Agents）。
+
 
 #### 整合範例
 
