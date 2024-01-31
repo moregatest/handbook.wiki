@@ -33,10 +33,10 @@
    - **來源**: [html2text](https://github.com/Alir3z4/html2text/blob/master/docs/how_it_works.md)
    - **用法**: `python -m html2text --ignore-images`
 
-8. **TTS**
+8. **GPT-SoVITS**
    - **功能**: 文字轉聲音，支援根據輸入語音模仿輸出。
-   - **來源**: [TTS](https://github.com/coqui-ai/TTS)
-   - **DEMO**: [huggingface](https://huggingface.co/spaces/coqui/xtts)
+   - **來源**: [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS/blob/main/docs/cn/README.md)
+   - **參考**: [Youtube](https://youtu.be/BDC2aJJFSgE?si=fk1J9DVgMPnEdqCz)
 
 9. **sqlite-utils**
    - **功能**: Python開發的sqlite萬用瑞士刀。
