@@ -95,7 +95,14 @@
      - **代碼簡潔**：無需深入代碼即可理解其運作原理。
      - **支持異步和工具使用**：包括流式響應和工具的異步支持。
      - **複雜工作流程的創建能力**：例如創建代理（Agents）。
-
+17. **Pyinstaller
+    - **來源**: [Pyinstaller](https://github.com/pyinstaller/pyinstaller) 
+    - **簡介**：
+     - 跨平台，支持Windows、Mac OS和Linux。
+     - 可打包成單一檔案或目錄。
+     ```
+     pyinstaller xxx.py 
+     ```
 
 #### 整合範例
 
