@@ -82,7 +82,7 @@
 15. **steampipe - SQLITE外掛之王**
     - **來源**: [steampipe](https://hub.steampipe.io/plugins)
 
-16. **simpleaichat
+16. **simpleaichat**
     - **來源**: [simpleaichat](https://github.com/minimaxir/simpleaichat) 
 
     - **簡介**：
@@ -95,7 +95,8 @@
      - **代碼簡潔**：無需深入代碼即可理解其運作原理。
      - **支持異步和工具使用**：包括流式響應和工具的異步支持。
      - **複雜工作流程的創建能力**：例如創建代理（Agents）。
-17. **Pyinstaller
+
+17. **Pyinstaller**
     - **來源**: [Pyinstaller](https://github.com/pyinstaller/pyinstaller) 
     - **簡介**：
      - 跨平台，支持Windows、Mac OS和Linux。
