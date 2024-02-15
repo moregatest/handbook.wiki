@@ -104,6 +104,12 @@
      ```
      pyinstaller xxx.py 
      ```
+18. **Ollama**
+    - **來源**: [Ollama](https://github.com/ollama/ollama) 
+    - **簡介**：
+     - 本地AI萬用橋接器。
+     - 支援Mac Linux
+
 
 #### 整合範例
 
