@@ -1,5 +1,3 @@
-# Ubuntu
----
 
 # Neovim 與 Vim-plug 安裝指南 (Ubuntu)
 
