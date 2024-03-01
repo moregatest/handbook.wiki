@@ -1,5 +1,4 @@
-
-#Ubuntu
+# Ubuntu
 
 ## Neovim 安裝
 
