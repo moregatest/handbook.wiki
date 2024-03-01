@@ -110,6 +110,17 @@
      - 本地AI萬用橋接器。
      - 支援Mac Linux
 
+19. **Ripgrep**
+    - **來源**: [Ripgrep](https://github.com/BurntSushi/ripgrep) 
+    - **簡介**：
+     - 高效能的行命令搜索工具，被設計用於快速搜索大型代碼庫。
+     - 支援正則表達式，並默認忽略.gitignore中的文件。
+     ```
+     # 
+     # -I 選項告訴 rg 忽略二進制文件。這是因為二進制文件中的文本通常不是人類可讀的，且搜索這些文件可能會產生雜亂的結果。
+     # -A 5 是一個後置選項，它指定了在匹配行之後顯示額外的5行。這對於理解匹配上下文很有幫助。
+     rg -I -A 5 read_ribbons | llm --system 'explain what read ribbons are' -m gpt-4-turbo
+     ```
 
 #### 整合範例
 
