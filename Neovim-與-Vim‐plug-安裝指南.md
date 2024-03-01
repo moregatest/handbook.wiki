@@ -123,3 +123,67 @@ vim-plug 是一個簡單的插件管理器，用於 Vim 和 Neovim。
 - 確保 Termux 應用和其所有軟件包都更新到最新版本以避免兼容性問題。
 
 這份說明文件概述了在 Termux 環境下安裝 Neovim 和 vim-plug 的基本步驟，希望能夠幫助你順利完成安裝和配置。
+
+
+為了方便使用和參考，我將為你提供一份在 Mac 環境下安裝 Neovim 和 vim-plug 的詳細說明文件。這份文件將指導你通過幾個簡單的步驟完成安裝過程。
+
+---
+
+# Mac
+
+本指南將幫助你在 Mac 上安裝 Neovim 和 Vim-Plug，一個流行的 Vim 插件管理器。
+
+## 安裝 Neovim
+
+### 使用 Homebrew 安裝
+
+1. **打開終端**：找到並啟動 Terminal 應用程序。
+
+2. **安裝 Homebrew**（如果尚未安裝）：在終端中輸入以下命令並執行：
+
+   ```sh
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
+
+3. **使用 Homebrew 安裝 Neovim**：執行以下命令：
+
+   ```sh
+   brew install neovim
+   ```
+
+4. **確認安裝**：安裝完成後，你可以通過執行 `nvim` 命令來啟動 Neovim，確認安裝成功。
+
+## 安裝 Vim-Plug
+
+Vim-Plug 是一個為 Vim 和 Neovim 設計的輕量級插件管理器。
+
+1. **安裝 Vim-Plug**：在終端中執行以下命令來安裝 Vim-Plug：
+
+   ```sh
+   curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
+        https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+   ```
+
+2. **配置 Neovim 以使用 Vim-Plug**：
+
+   - 打開或創建 Neovim 的配置文件 `~/.config/nvim/init.vim`。如果 `.config/nvim` 目錄不存在，請先創建它。
+   - 在 `init.vim` 文件中加入以下配置，以開始使用 Vim-Plug：
+
+     ```vim
+     call plug#begin('~/.local/share/nvim/plugged')
+
+     " 在這裡加入你想安裝的插件
+     " 例如：Plug 'junegunn/goyo.vim'
+
+     call plug#end()
+     ```
+
+3. **安裝插件**：啟動 Neovim，運行 `:PlugInstall` 命令來安裝你的插件。
+
+## 結語
+
+恭喜你！此時，你已經成功在 Mac 上安裝了 Neovim 和 Vim-Plug。你現在可以開始探索 Neovim 的強大功能並通過 Vim-Plug 管理你的 Vim 插件了。
+
+---
+
+請按照上述步驟進行操作，如果遇到任何問題，可以查閱相關的官方文檔或尋求社區的幫助。
