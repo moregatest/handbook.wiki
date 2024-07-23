@@ -102,7 +102,7 @@
      - 跨平台，支持Windows、Mac OS和Linux。
      - 可打包成單一檔案或目錄。
      ```
-     pyinstaller xxx.py 
+     pyinstaller -F xxx.py 
      ```
 18. **Ollama**
     - **來源**: [Ollama](https://github.com/ollama/ollama) 
